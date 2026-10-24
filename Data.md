@@ -12,4 +12,10 @@ globals.json               global variables
 history/yyyy-MM-dd.json    request history, one file per day
 responses/{requestId}.json last responses of a saved request
 session.json               open tabs, drafts, active environment
+workspace.json             the data folder's id and last known path
 ```
+
+`workspace.json` holds a random id that Hermes uses to find this folder's secrets in the OS keychain (see
+[Secrets](Secrets)). Because the id is inside the folder, you can move or rename the folder and keep its secrets.
+If you delete the file, Hermes makes a new id and can no longer find the old secrets. If you copy the folder, the copy
+gets its own id and a copy of the secrets.
