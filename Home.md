@@ -5,3 +5,5 @@ Welcome to the Hermes wiki!
 - [Keyboard shortcuts](Keyboard-shortcuts)
 - [Releases](Releases)
 - [Data](Data)
+- [Secrets](Secrets)
+- [Dynamic variables](Dynamic-variables)
